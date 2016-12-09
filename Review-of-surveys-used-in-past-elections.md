@@ -1,3 +1,5 @@
+We’re reviewing previous surveys to identify what features and functionality might be needed, or otherwise useful, in this candidate survey project.
+
 # For reviewers:
 
 * Please italicize the survey/group name once you’ve finished reviewing a given survey to mark it done.
