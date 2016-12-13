@@ -54,8 +54,7 @@ Thomson, Lord, Sunstrum, Heather, Nenshi, Harper, Larabie, O'Brien, Vandenbrink,
 * Quantity of questions: 6
 * How many answers were they getting? How many people surveyed responded? Were all the questions answered?: Only found Nenshi's responses???? He answered all the questions but did not always select a yes/no/not sure option.
 * Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Strength (Question had simple header and more detailed subheader)
-<br>Responders:<br>
-Thomson, Lord, Sunstrum, Heather, Nenshi, Harper, Larabie, O'Brien, Vandenbrink, Sutherland, Dowhan, Magliocca, Poon, Ripley, Wong, Stevenson, Chu, Bowles, Connelly, Pootmans, Taylor, Newman, Carra, Katz, Chabot, Dossa, Maxim, Keating, Kusie, Colley-Urquhart, Sorokoski, Demong, Kao
+
 7. _CivicCamp Campaign Finance Disclosure_ (disclosure2013.azurewebsites.net not found on archive.org)
 8. [Coalition for a Healthy Calgary, Pesticide Bylaw](https://www.facebook.com/permalink.php?story_fbid=556512671088046&id=100613880011263)
 9. [Common Sense Calgary](https://web.archive.org/web/20131019115129/http://commonsensecalgary.com/candidate-surveys/)
