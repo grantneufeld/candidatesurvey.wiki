@@ -11,13 +11,21 @@ We’re reviewing previous surveys to identify what features and functionality m
 * Quantity of questions.
 * How many answers were they getting? How many people surveyed responded? Were all the questions answered?
 * Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project?
-
+* Who answered/did not answer
 # Past Surveys for review
 
 ## 2013 Calgary Municipal election surveys
 
 1. _ArtsVote Calgary_ (site not archived; artsvotecalgary.ca/municipal-survey-responses)
 2. [_Calgarians for Transportation Choice_](https://calgarians4transportationchoice.org/municipal-election-questions/candidate-responses/)
+<br>**Notes:** All long answer response format. Questions were quite long, sometimes containing multiple questions. Questions often prefaced with a statistic (e.g 98% Calgarians are uncomfortable riding in traffic). 
+It would be useful if the question text linked directly to the source/reference for the statistic.
+Responders:
+Nenshi, Harper, Hilton-Obrien, Sutherland, Vandenbrink
+Non-responders
+Heather, Hunter, Jackman, Lord, Papez, Perrault, Sunstrum, Thomson, Larabie, Bowen-Eyre, McDonald, Stabbler, D'Souza, Haglund, Scarpino
+
+
 3. _Calgary Election and Sport_ (site blocked on Blogger, and was set to prevent archiving; calgary-election-and-sport.blogspot.ca)
 4. [Calgary Journal](http://calgaryjournal.ca/index.php/election-news/1897-election-candidate-questions-2)
 5. [Canadian Taxpayers Federation Calgary](http://www.taxpayer.com/news-releases/ctf-releases-calgary-candidate-survey)
@@ -40,4 +48,3 @@ We’re reviewing previous surveys to identify what features and functionality m
 1. [Better Calgary Campaign](https://web.archive.org/web/20071015062539/http://www.bettercalgary.ca/endorsements.php)
 2. [Inner City Coalition of Calgary](https://web.archive.org/web/20071013103750/http://icccalgary.ca/F00_forum.html)
 3. [Take Back Your City](https://web.archive.org/web/20071112115105/http://www.takebackyourcity.ca/alberta.php/surveys/index)
-
