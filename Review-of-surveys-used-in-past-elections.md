@@ -21,13 +21,8 @@ We’re reviewing previous surveys to identify what features and functionality m
 * Response format: All long answer.
 * multi-part/conditional/branching questions: Multi-part in the sense that some items contained multiple questions. No condition/branching questions.
 * Quantity of questions: 8
-* How many answers were they getting? How many people surveyed responded? Were all the questions answered?
-
-* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Questions contained a lot of contextual information. For questions that did not provide context (e.g. New York Experience project), the candidate sometimes provided the context.
-# Past Surveys for review
-
-Questions were quite long, sometimes containing multiple questions. Questions often prefaced with a statistic (e.g 98% Calgarians are uncomfortable riding in traffic). 
-It would be useful if the question text linked directly to the source/reference for the statistic.
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered? See responders.
+* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Questions contained a lot of contextual information. For questions that did not provide context (e.g. New York Experience project), the candidate sometimes provided the context. Questions often prefaced with a statistic (e.g 98% Calgarians are uncomfortable riding in traffic). It would be useful if the question text linked directly to the source/reference for the statistic.
 <br>Responders:<br>
 Nenshi, Harper, Hilton-Obrien, Sutherland, Vandenbrink, Dowhan, Magliocca, Ripley, Wong, Stevenson, Ferguson, Lundy, Phillips, Hartford, MacLeod, Brando, Hearn, Pootmans, Hamel, Hurdman, Grochowski, Brent, Farrell, Nodwell, Newman, Woolley, Hehr, Carra, Teppler, Pincott, Sweet, Taylor, Keating, Kusie, Stewart, Colley-Urquhart, Frisch, Martin, Vyboh, Kao
 <br>Non-responders:<br>
