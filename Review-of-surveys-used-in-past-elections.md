@@ -17,7 +17,7 @@ We’re reviewing previous surveys to identify what features and functionality m
 ## 2013 Calgary Municipal election surveys
 
 1. _ArtsVote Calgary_ (site not archived; artsvotecalgary.ca/municipal-survey-responses)
-2. [Calgarians for Transportation Choice](https://calgarians4transportationchoice.org/municipal-election-questions/candidate-responses/)
+2. [_Calgarians for Transportation Choice_](https://calgarians4transportationchoice.org/municipal-election-questions/candidate-responses/)
 3. _Calgary Election and Sport_ (site blocked on Blogger, and was set to prevent archiving; calgary-election-and-sport.blogspot.ca)
 4. [Calgary Journal](http://calgaryjournal.ca/index.php/election-news/1897-election-candidate-questions-2)
 5. [Canadian Taxpayers Federation Calgary](http://www.taxpayer.com/news-releases/ctf-releases-calgary-candidate-survey)
