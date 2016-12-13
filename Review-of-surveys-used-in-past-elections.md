@@ -19,19 +19,43 @@ We’re reviewing previous surveys to identify what features and functionality m
 2. [_Calgarians for Transportation Choice_](https://calgarians4transportationchoice.org/municipal-election-questions/candidate-responses/)
 <br>**Notes:** 
 * Response format: All long answer.
-* multi-part/conditional/branching questions: Multi-part in the sense that some items contained multiple questions. No condition/branching questions.
+* multi-part/conditional/branching questions: None.
 * Quantity of questions: 8
-* How many answers were they getting? How many people surveyed responded? Were all the questions answered? See responders.
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered?: See responders.
 * Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Questions contained a lot of contextual information. For questions that did not provide context (e.g. New York Experience project), the candidate sometimes provided the context. Questions often prefaced with a statistic (e.g 98% Calgarians are uncomfortable riding in traffic). It would be useful if the question text linked directly to the source/reference for the statistic.
 <br>Responders:<br>
-Nenshi, Harper, Hilton-Obrien, Sutherland, Vandenbrink, Dowhan, Magliocca, Ripley, Wong, Stevenson, Ferguson, Lundy, Phillips, Hartford, MacLeod, Brando, Hearn, Pootmans, Hamel, Hurdman, Grochowski, Brent, Farrell, Nodwell, Newman, Woolley, Hehr, Carra, Teppler, Pincott, Sweet, Taylor, Keating, Kusie, Stewart, Colley-Urquhart, Frisch, Martin, Vyboh, Kao
+Thomson, Lord, Nenshi, Harper, Hilton-Obrien, Sutherland, Vandenbrink, Dowhan, Magliocca, Ripley, Wong, Stevenson, Ferguson, Lundy, Phillips, Hartford, MacLeod, Brando, Hearn, Pootmans, Hamel, Hurdman, Grochowski, Brent, Farrell, Nodwell, Newman, Woolley, Hehr, Carra, Teppler, Pincott, Sweet, Taylor, Keating, Kusie, Stewart, Colley-Urquhart, Frisch, Martin, Vyboh, Kao
 <br>Non-responders:<br>
 Heather, Hunter, Jackman, Lord, Papez, Perrault, Sunstrum, Thomson, Larabie, Bowen-Eyre, McDonald, Stabbler, D'Souza, Haglund, Scarpino, Poon, Tag, Wellman (stopped adding after ward 4 b/c I assumed they tried to survey all candidates).
 3. _Calgary Election and Sport_ (site blocked on Blogger, and was set to prevent archiving; calgary-election-and-sport.blogspot.ca)
 4. [Calgary Journal](http://calgaryjournal.ca/index.php/election-news/1897-election-candidate-questions-2)
-<br>**Notes:** 
-5. [Canadian Taxpayers Federation Calgary](http://www.taxpayer.com/news-releases/ctf-releases-calgary-candidate-survey)
-6. [CFIB, Canadian Federation of Independent Business, Small Business](http://www.cfib-fcei.ca/english/article/5524-mayoral-candidates-weigh-in-on-small-business-issues.html)
+<br>**Notes:**
+* Response format: All long answer.
+* multi-part/conditional/branching questions: Multi-part in the sense that some items contained multiple questions. No condition/branching questions.
+* Quantity of questions: 5
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered?: See responders. Candidates that responded answered all questions.
+* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Questions were whimsical (e.g. what would you bring to a deserted island?).  Response format was non-obvious. You had to click on its question to see the answers (but this allowed you to compare responses across candidates)
+
+<br>Responders:<br>
+Jackman, Heather, Perrault, Harper, Dowhan, Shterngartz, Hearn, Bowles, Conelly, Pootmans, Taylor, Newman, Lahue, Katz, Dossa, Pincott, Maxim, Kusie, Frisch, Kao
+
+5. [_Canadian Taxpayers Federation Calgary_](http://www.taxpayer.com/news-releases/ctf-releases-calgary-candidate-survey)
+* Response format: yes/no questions with "other" option where responder could provide a short-answer.
+* multi-part/conditional/branching questions: No.
+* Quantity of questions: 5
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered?: See responders. Candidates that responded answered all questions.
+* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Strength was that results were presented in a color coded table that allowed you to easily compare responses across candidate. Good model for presenting data to electorate. Simple format made it easier to compare responses between candidates, but ability to add optional text to response allowed candidates to provide additional useful info.
+<br>Responders:<br>
+Thomson, Lord, Sunstrum, Heather, Nenshi, Harper, Larabie, O'Brien, Vandenbrink, Sutherland, Dowhan, Magliocca, Poon, Ripley, Wong, Stevenson, Chu, Bowles, Connelly, Pootmans, Taylor, Newman, Carra, Katz, Chabot, Dossa, Maxim, Keating, Kusie, Colley-Urquhart, Sorokoski, Demong, Kao
+
+6. [_CFIB, Canadian Federation of Independent Business, Small Business_](http://www.cfib-fcei.ca/english/article/5524-mayoral-candidates-weigh-in-on-small-business-issues.html)
+* Response format: 1 long answer. Other questions were multiple choice (Yes, No, Not sure) with option to provide additional information.
+* multi-part/conditional/branching questions: No.
+* Quantity of questions: 6
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered?: Only found Nenshi's responses???? He answered all the questions but did not always select a yes/no/not sure option.
+* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Strength (Question had simple header and more detailed subheader)
+<br>Responders:<br>
+Thomson, Lord, Sunstrum, Heather, Nenshi, Harper, Larabie, O'Brien, Vandenbrink, Sutherland, Dowhan, Magliocca, Poon, Ripley, Wong, Stevenson, Chu, Bowles, Connelly, Pootmans, Taylor, Newman, Carra, Katz, Chabot, Dossa, Maxim, Keating, Kusie, Colley-Urquhart, Sorokoski, Demong, Kao
 7. _CivicCamp Campaign Finance Disclosure_ (disclosure2013.azurewebsites.net not found on archive.org)
 8. [Coalition for a Healthy Calgary, Pesticide Bylaw](https://www.facebook.com/permalink.php?story_fbid=556512671088046&id=100613880011263)
 9. [Common Sense Calgary](https://web.archive.org/web/20131019115129/http://commonsensecalgary.com/candidate-surveys/)
