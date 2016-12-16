@@ -58,7 +58,17 @@ Thomson, Lord, Sunstrum, Heather, Nenshi, Harper, Larabie, O'Brien, Vandenbrink,
 7. _CivicCamp Campaign Finance Disclosure_ (disclosure2013.azurewebsites.net not found on archive.org)
 8. [Coalition for a Healthy Calgary, Pesticide Bylaw](https://www.facebook.com/permalink.php?story_fbid=556512671088046&id=100613880011263)
 9. [Common Sense Calgary](https://web.archive.org/web/20131019115129/http://commonsensecalgary.com/candidate-surveys/)
-10. [Green Calgary, Recycling Council of Alberta, DIG, Sustainability](https://web.archive.org/web/20131209174439/http://www.greencalgary.org/resources/calgary-municipal-election-2013/)
+10. [_Green Calgary, Recycling Council of Alberta, DIG, Sustainability_](https://web.archive.org/web/20131209174439/http://www.greencalgary.org/resources/calgary-municipal-election-2013/)
+
+* Response format: All long answer. Questions were pretty straight forward and simply.
+* multi-part/conditional/branching questions: None.
+* Quantity of questions: 5
+* How many answers were they getting? How many people surveyed responded? Were all the questions answered?: Response length varied greatly between candidates from a sentence to an entire paragraph 
+* Are there any weaknesses in the info gathering method used, that we might be able to improve upon with this project: Presentation of the results was awkward because you only saw the candidates answers. To see the questions you had to scroll up to the top of the page. Not clear why this survey did't get more responses.
+<br>Responders:<br> Heather, Papez, Thomson, Harper, Vandenbrink, Dowhan, Ripley, Wong, Stevenson, MacLeoud, Istvanffy, Alexander, Nodwell, Carra, Pincott, Kao, Ferguson, Hurdman, Hehr, Mowat, Scarpino, Grochowski, Martin, Vyboh
+
+
+
 11. Know Your Candidate
     1. [City Council Candidates](http://www.knowyourcandidates.ca/municipality-calgary/index.html)
     2. [Public School Trustee Candidates](http://www.knowyourcandidates.ca/calgary-public-school-board/index.html)
