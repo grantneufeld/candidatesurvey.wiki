@@ -34,7 +34,7 @@ Heather, Hunter, Jackman, Lord, Papez, Perrault, Sunstrum, Thomson, Larabie, Bow
 
 3. _Calgary Election and Sport_ (site blocked on Blogger, and was set to prevent archiving; calgary-election-and-sport.blogspot.ca)
 
-4. [Calgary Journal](http://calgaryjournal.ca/index.php/election-news/1897-election-candidate-questions-2)
+4. [_Calgary Journal_](http://calgaryjournal.ca/index.php/election-news/1897-election-candidate-questions-2)
   * **ranking:** Low. Likely to continue. Unlikely to participate in collective survey.
 <br>**Notes:**
   * Response format: All long answer.
