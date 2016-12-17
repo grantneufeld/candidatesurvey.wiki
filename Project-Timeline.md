@@ -6,6 +6,12 @@ Start: December, Finish: January 10, 2017
 * recruit folks to take on those roles.
 * (note that some roles will be added/changed as the project proceeds and we figure out more of what we’ll actually need.)
 
+**Prepare Surveyor Questions**
+Start: December, Finish: December 23
+
+**Prepare Candidate Survey Questions**
+Start: December, Finish: December 23
+
 **Research**;
 Start: December, Finish: January 23, 2017
 * review past surveys to identify surveying features needed/used and other relevant details.
