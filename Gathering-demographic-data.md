@@ -14,26 +14,28 @@ The following is just a brainstorming list of *possible* things that could be lo
 * gender
 * ethnic heritage(s)
 * first nation (if so, which nation(s)), inuit, métis
-* educational history
 * place of birth
 * how long have they (or their forebears) been in this country
-* profession(s)
-* income level
-* disabilities
+* how long have they lived in the city
+* how long have they lived in the particular ward/riding/district they are running in
 * languages known
 * first language
-* political party affiliations
+* disabilities
+* educational history
+* profession(s)
+* employment status
+* income level
 * have they ever experienced poverty
 * have they ever been homeless
 * do they currently rent/own/squat/etc. their residence
 * how many people do they share their residence with
+* relationship status
+* number of offspring, grandchildren & great-grandchildren+
 * dietary restrictions (veg, gluten, sugar, etc.)
 * alcohol consumption type
 * drug use
-* employment status
-* relationship status
-* number of offspring, grandchildren & great-grandchildren+
 * what sort of question(s) could be asked to gauge exercise levels and types?
+* political party affiliations
 
 ## Uses
 
