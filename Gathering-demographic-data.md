@@ -13,7 +13,7 @@ The following is just a brainstorming list of *possible* things that could be lo
 * age
 * gender
 * ethnic heritage(s)
-* first nation (if so, which nation(s)), inuit, meti
+* first nation (if so, which nation(s)), inuit, métis
 * educational history
 * place of birth
 * how long have they (or their forebears) been in this country
