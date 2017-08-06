@@ -31,7 +31,7 @@ The following is just a brainstorming list of *possible* things that could be lo
 * how many people do they share their residence with
 * relationship status
 * number of offspring, grandchildren & great-grandchildren+
-* dietary restrictions (veg, gluten, sugar, etc.)
+* dietary restrictions (veg, gluten, sugar, halal, kosher, etc.)
 * alcohol consumption type
 * drug use
 * what sort of question(s) could be asked to gauge exercise levels and types?
